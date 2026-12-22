@@ -212,14 +212,13 @@ Job opportunities, contract work & a recruiter partner network connecting learne
 
 ---
 
-## 👩‍💼 Founding Team
+## 👩‍💼 Leadership Team
 
 | Name | Role | Location | LinkedIn |
 |------|------|----------|----------|
 | Raghavendra R | Platform Owner | 🇧🇪 Belgium | [![LinkedIn](https://img.shields.io/badge/-Connect-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/raghavendracloud) |
 | Sonali Kurade | Co-Founder | 🇮🇳 Pune, India | [![LinkedIn](https://img.shields.io/badge/-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/techopsbysonali/) |
-| Siva Sankari | Co-Founder | 🇸🇬 Singapore | [![LinkedIn](https://img.shields.io/badge/-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/learnwithsankari/) |
-| Anitha D | Co-Founder | 🇮🇳 Tirupur, India | [![LinkedIn](https://img.shields.io/badge/-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/anidigitalhub/) |
+| Viveka Sharma | Co-Founder | - | [![LinkedIn](https://img.shields.io/badge/-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/aiwithviveka/) |
 
 ---
 
